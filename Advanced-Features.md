@@ -186,7 +186,7 @@ entropy_precise = shannon_entropy(data, precision=Decimal)
 - [Theory](Theory) - Mathematical foundations of entropy measures
 
 ### External Resources
-- [Information Theory Textbook](https://web.stanford.edu/~cover/elements/) - Cover & Thomas
+- [Information Theory Textbook](http://staff.ustc.edu.cn/~cgong821/Wiley.Interscience.Elements.of.Information.Theory.Jul.2006.eBook-DDU.pdf) - Cover & Thomas (PDF)
 - [Entropy in Data Science](https://towardsdatascience.com/entropy-how-decision-trees-make-decisions-2946b9c18c8) - Practical applications
 - [Python Information Theory](https://dit.readthedocs.io/) - Alternative library
 
