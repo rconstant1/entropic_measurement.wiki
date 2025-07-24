@@ -4,6 +4,21 @@ Welcome to the documentation hub for the Entropic Measurement project! This wiki
 
 ## 📋 Navigation
 
+## 🚧 Project Status: Experimental / Not Production Ready
+This project is experimental and not yet production-ready.**
+- No release published on PyPI
+- Test coverage below 90%
+- API subject to breaking changes
+- Use for research, prototyping, or pilot study only
+
+## Known Limitations
+
+- **No native tensor support** for PyTorch/TensorFlow in all modules (workarounds via array conversion only; direct tensor API WIP)
+- **No automatic GPU inference:** All calculations are CPU-only (no CUDA/OpenCL/autodetect)
+- **No persistent state or model serialization**
+- **Not optimized for large-scale or batch workloads**
+- **No formal security audit** or LTS guarantee
+
 ### Getting Started
 - **[Quick Start Guide](Quick-Start-Guide)** - Get up and running in minutes
 - **[Installation](Installation)** - Step-by-step installation instructions
