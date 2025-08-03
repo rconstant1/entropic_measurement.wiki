@@ -1,7 +1,7 @@
 # Welcome to the Entropic Measurement Wiki
 Welcome to the documentation hub for the Entropic Measurement project! This wiki serves as your comprehensive guide to understanding, implementing, and contributing to this innovative measurement framework.
 ## 📋 Navigation
-### 🚧 Project Status: Now Available on PyPI
+### PyPI package
 This project is now officially published on PyPI and ready for installation and use.
 - **Official PyPI package available:** [https://pypi.org/project/entropic-measurement/](https://pypi.org/project/entropic-measurement/)
 - Test coverage below 90%
