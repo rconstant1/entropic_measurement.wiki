@@ -34,7 +34,7 @@ This project is now officially published on PyPI and ready for installation and 
 - **[Testing](Testing)** - Testing guidelines and procedures
 ### Resources
 - **[Examples](Examples)** - Practical examples and use cases
-- **[Kaggle Example: Bias Correction](Kaggle-Example:-Bias-Correction)** - Kaggle-specific bias correction example
+- **[Kaggle Example: Bias Correction](/Kaggle-Example:-Bias-Correction)** - Kaggle-specific bias correction example
 - **[FAQ](FAQ)** - Frequently asked questions
 - **[Glossary](Glossary)** - Key terms and definitions
 - **[External Resources](External-Resources)** - Related papers, tools, and links
